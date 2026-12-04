@@ -1,0 +1,44 @@
+<style id="elementor-post-4458">.elementor-4458 .elementor-element.elementor-element-0108cf5{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-4458 .elementor-element.elementor-element-0108cf5.tahefobu-effects-transparent-yes{background-color:transparent !important;position:absolute;width:100%;left:0;top:0;}/* Start custom CSS *//* Sticky header: keep logo at original size */
+.ta-sticky-active .elementor-element-6454058a img,
+.ta-sticky-active img.e-1c0f3146-1799 { width: 180px !important; }
+@media (max-width: 767px) {
+  .ta-sticky-active .elementor-element-6454058a img,
+  .ta-sticky-active img.e-1c0f3146-1799 { width: 140px !important; }
+}
+
+/* Sticky header: dark purple gradient + brand gradient bottom line */
+.ta-sticky-active .elementor-element-0108cf5 {
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  isolation: isolate;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+.ta-sticky-active .elementor-element-0108cf5::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(11, 4, 32, 0.96) 0%, rgba(38, 12, 78, 0.96) 55%, rgba(74, 18, 96, 0.96) 100%);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  pointer-events: none;
+}
+.ta-sticky-active .elementor-element-0108cf5::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #F0566B 0%, #8D52FD 100%);
+  pointer-events: none;
+}
+
+/* Header buttons: keep labels on one line */
+.elementor-element-2ae11a19,
+.elementor-element-18159d67 { white-space: nowrap; }/* End custom CSS */</style># START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+
+Sitemap: https://jakesampanportfolio.site/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK
